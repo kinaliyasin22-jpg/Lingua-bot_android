@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:contentDescription="LinguaBot"
+                android:src="@mipmap/ic_launcher_round" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="LinguaBot"
+                android:textColor="#1E1B4B"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnOpenSettings"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:backgroundTint="#E2E8F0"
+                android:text="Ayarlar"
+                android:textColor="#1E293B"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatsBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#EEF2FF"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="8dp"
+            android:text="224 Dil · 0 Geçmiş · 0 Favori"
+            android:textColor="#312E81"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnOpenHistory"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#E2E8F0"
+                android:text="Geçmiş"
+                android:textColor="#1E293B"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnOpenMulti"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#EEF2FF"
+                android:text="8 Dil"
+                android:textColor="#312E81"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnOpenPhrases" 
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#E2E8F0"
+                android:text="Kalıplar"
+                android:textColor="#1E293B"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSelectLang"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#EEF2FF"
+            android:text="İngilizce (224 Dil)"
+            android:textColor="#1E1B4B" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etQuickText"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:background="@android:drawable/edit_text"
+                android:hint="Yazarak hızlı çevir..."
+                android:inputType="text"
+                android:paddingHorizontal="10dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnQuickTranslate"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="6dp"
+                android:backgroundTint="#4F46E5"
+                android:text="Çevir"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchAutoSpeak"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:checked="false"
+            android:text="Ekstra · Sesli yanıt (Tok ve kısık ses)"
+            android:textColor="#1E293B" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchMonochrome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:text="Siyah-Beyaz Görünüm"
+            android:textColor="#1E293B" />
+
+        <Button
+            android:id="@+id/btnToggleBubble"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#312E81"
+            android:text="Yüzen Tuş (0.6s: Başlat · 2s: Kapat)"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnToggleService" 
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#4F46E5"
+            android:text="Arka Plan Servisini Başlat"
+            android:textColor="#FFFFFF" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSleepNow"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#E2E8F0"
+                android:text="Uyku Modu"
+                android:textColor="#1E293B"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnWakeNow"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#DCFCE7"
+                android:text="Uyandır"
+                android:textColor="#166534"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#E2E8F0"
+            android:padding="10dp"
+            android:text="Durum: Kapalı"
+            android:textColor="#334155"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Son Çeviri / Yapay Zeka Yanıtı"
+            android:textColor="#475569"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvLastTranslation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#FFFFFF"
+            android:minHeight="80dp"
+            android:padding="14dp"
+            android:text="Konuşarak veya yukarıdan yazarak çeviri yapabilirsiniz. Uyku modunda uyandırmak için botun adını ('lingua') söylemeniz yeterlidir."
+            android:textColor="#0F172A"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSpeakLast"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#EEF2FF"
+                android:text="Dinle"
+                android:textColor="#312E81"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnCopyLast"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#E2E8F0"
+                android:text="Kopyala"
+                android:textColor="#1E293B"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnShareLast"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#E2E8F0"
+                android:text="Paylaş"
+                android:textColor="#1E293B"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
